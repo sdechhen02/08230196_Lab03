@@ -1,0 +1,168 @@
+> Sonam:
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sonam Dechen - Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Background FX canvases (particles + mouse trail) -->
+    <canvas id="bgParticles" aria-hidden="true"></canvas>
+    <canvas id="mouseTrail" aria-hidden="true"></canvas>
+
+    <!-- ===== Header & Navigation ===== -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">Sonam Dechen</div>
+        <ul class="nav-links">
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Dark / Light Toggle -->
+        <button
+          id="themeToggle"
+          class="icon-btn"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          <span class="sun">☀️</span><span class="moon">🌙</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- ===== Hero Section ===== -->
+    <section id="home" class="hero reveal">
+      <h1>Hello, I’m <span>Sonam Dechen</span></h1>
+      <p
+        id="typed"
+        data-text="Future-ready ICT Educator | B.Ed. ICT Student"
+      ></p>
+      <a href="#contact" class="btn ripple">Get in Touch</a>
+    </section>
+
+    <!-- ===== About Me ===== -->
+    <section id="about" class="section reveal">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <!-- fixed: use forward slash in the path -->
+        <img
+          src="6244381148847393011.jpg"
+          alt="Portrait of Sonam Dechen"
+          class="profile-img"
+        />
+        <p>
+          Hello! My name is <strong>Sonam Dechen</strong>, and I am an aspiring
+          ICT educator passionate about blending technology with education. I
+          enjoy creating interactive lessons, multimedia projects, and classroom
+          activities that make learning engaging, simple, and meaningful. My
+          goal is to keep learning and growing so I can empower students to use
+          technology responsibly and effectively.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section id="education" class="section reveal">
+      <h2>Education Background</h2>
+      <ul>
+        <li>
+          <strong>B.Ed. in Information Technology (Ongoing)</strong> - 3rd Year,
+          1st Semester
+        </li>
+        <li>
+          <strong>Higher Secondary Education</strong> - Dechentsemo Higher
+          Secondary School, Arts Stream
+        </li>
+        <li>
+          <strong>Teaching Practice</strong> - Gaining classroom experience
+          through practice teaching
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section reveal">
+      <h2>My Skills</h2>
+      <h3>Technical Skills :</h3>
+      <ul class="badges">
+        <li>Programming: C++, OOP, HTML, CSS</li>
+        <li>Lesson Tools: Multimedia Integration, Flowcharts, Visual Aids</li>
+        <li>Software: Microsoft Office, Basic Graphic Design, Video Editing</li>
+      </ul>
+      <h3>Soft Skills :</h3>
+      <ul class="badges">
+        <li>Communication & Classroom Management</li>
+        <li>Creativity & Lesson Innovation</li>
+        <li>Problem-Solving</li>
+        <li>Collaboration & Teamwork</li>
+        <li>Adaptability & Continuous Learning</li>
+      </ul>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section reveal">
+      <h2>Projects Showcase</h2>
+      <ul class="cards">
+        <li>
+          <strong>Flowchart-based Teaching Materials</strong> - Designed
+          interactive lesson activities using real-life examples.
+        </li>
+        <li>
+          <strong>Educational Multimedia Videos</strong> - Created short videos
+
+> Sonam:
+for lesson introductions and objectives.
+        </li>
+        <li>
+          <strong>Portfolio Website Design</strong> - Built a responsive
+          personal portfolio using HTML & CSS.
+        </li>
+        <li>
+          <strong>Microteaching on Cyberbullying</strong> - Developed lesson
+          plans, learner activities, and Bloom's Taxonomy questions.
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section reveal">
+      <h2>Contact Me</h2>
+      <p>
+        Email:
+        <a class="link" href="mailto:sonamdechen246@gmail.com"
+          >sonamdechen246@gmail.com</a
+        >
+      </p>
+      <form id="contactForm">
+        <label for="name">Your Name:</label><br />
+        <input type="text" id="name" required /><br /><br />
+
+        <label for="email">Your Email:</label><br />
+        <input type="email" id="email" required /><br /><br />
+
+        <label for="message">Your Message:</label><br />
+        <textarea id="message" required></textarea><br /><br />
+
+        <button type="submit" class="ripple">Send</button>
+      </form>
+      <!-- confetti canvas -->
+      <canvas id="confetti" aria-hidden="true"></canvas>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <p>&copy; 2025 Sonam Dechen | All Rights Reserved</p>
+    </footer>
+
+    <!-- Back-to-top (created by JS as well; this fallback ensures it exists if JS loads late) -->
+    <button id="backToTop" class="fab" aria-label="Back to top">↑</button>
+  </body>
+</html>
